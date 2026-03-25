@@ -42,6 +42,6 @@ cargo run -p client
 
 This project is currently in active development as an educational exercise in Rust networking and cryptography. It is not yet intended to replace commercial VPN solutions.
 
-<br><br><br>
+<br><br>
 
-<center>Made with 💜 by kiera<center>
+Made with 💜 by kiera
